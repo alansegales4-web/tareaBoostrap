@@ -1,0 +1,45 @@
+.hero{
+    background-image: url("../imags/cabecera.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+}
+.footer{
+    background-image: url(../imags/pie.jpeg);
+}
+.img{
+    height: 230px;
+}
+p{
+    margin: 0%;
+}
+.hero1{
+    font-weight: 900;
+    color: white;
+}
+.hero2{
+    font-weight: 900;
+    color: white; 
+}
+.hero3{
+    color: rgb(131, 131, 40);
+    font-weight: 900;
+}
+.footer{
+    text-align: center;
+    font-weight: 500;
+}
+.pie{
+    color: yellow;
+    font-weight: 500;
+}
+.img-matriz{
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+.contacto {
+  background-color: #f8f9fa;
+  padding: 40px 0;
+  margin-top: 40px;
+}
